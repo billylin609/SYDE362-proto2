@@ -42,7 +42,7 @@
 /**
  * 0 = normal (CW increases), 1 = inverted (CCW increases)
  */
-#define ANGLE_INVERT        1
+#define ANGLE_INVERT        0
 
 #define BUTTON_GPIO         GPIO_NUM_15
 #define DEBOUNCE_MASK       0xFF
